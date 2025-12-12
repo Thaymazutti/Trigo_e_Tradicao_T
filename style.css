@@ -1,12 +1,12 @@
-*{
-padding: 0;
-margin: 0;
-box-sizing: border-box;
-/* font-family: "Segoe", sans-serif;
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /* font-family: "Segoe", sans-serif;
 font-family: "Noto Sans", serif; */
 }
 
-:root{
+:root {
     --branco: #fff;
     --beje: #c9b999;
     --marrom-escuro: #603813;
@@ -24,27 +24,28 @@ font-family: "Noto Sans", serif; */
 
 @font-face {
     font-family: Noto Sans;
-     src: url(./fonts/noto-sans-condensed-black.ttf);
+    src: url(./fonts/noto-sans-condensed-black.ttf);
     font-weight: bolder;
 }
 
-body{
+body {
     background-color: var(--fundo-site);
 }
 
-.faixa-marrom{
+.faixa-marrom {
     background-color: #603813;
     height: 115px;
     width: 100%;
 }
+
 /* HEADER */
 
-header{
+header {
     width: 100%;
     /* background-color: #6c4b3b; */
 }
 
-header>div.container-flex{
+header>div.container-flex {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -52,42 +53,42 @@ header>div.container-flex{
     /* background-color: #6c4b3b; */
 }
 
-.container-flex{
+.container-flex {
     width: 85%;
     max-width: 1440px;
     margin: 0 auto;
 }
 
-#logo{
+#logo {
     width: 200px;
 }
 
-.links{
+.links {
     /* para centralizar o menu */
-    
+
     display: flex;
     align-items: center;
     gap: 20px;
 }
 
-.links a{
+.links a {
     font-size: 25px;
     color: var(--preto);
     text-decoration: none;
 }
 
-.links a:hover{
+.links a:hover {
     color: var(--marrom-escuro);
     border-bottom: 1px solid var(--marrom-escuro);
 }
 
 #icone-barras,
 #icone-x,
-#menu_botao{
+#menu_botao {
     display: none;
 }
 
-.banner{
+.banner {
     width: 100%;
     height: calc(100vh - 157px - 115px);
     background: url(./img/tempImageGQPqF5\ 1.jpg);
@@ -114,6 +115,9 @@ header>div.container-flex{
 /* COLUNA DO TEXTO */
 .sobre-texto {
     flex: 1;
+    font-family: Segoe;
+    src: url(./fonts/SegoeUIVF.ttf);
+    font-weight: 100;
 }
 
 .sobre-texto h2 {
@@ -174,7 +178,7 @@ header>div.container-flex{
 .cardapio h2 {
     font-size: 32px;
     font-weight: 700;
-    color: #b88b63; 
+    color: #b88b63;
     margin-bottom: 50px;
 }
 
@@ -208,12 +212,11 @@ header>div.container-flex{
     margin-top: 20px;
     font-size: 22px;
     font-weight: 700;
-    color: #5a3b27; 
+    color: #5a3b27;
 }
 
-/* ======================= */
 /*       NOSSOS CURSOS     */
-/* ======================= */
+
 
 .cursos {
     display: flex;
@@ -253,7 +256,7 @@ header>div.container-flex{
 
 .cursos-texto {
     max-width: 420px;
-    
+
 }
 
 .cursos-texto h2 {
@@ -261,7 +264,7 @@ header>div.container-flex{
     font-weight: 700;
     color: #c49a79;
     margin-bottom: 25px;
-    
+
 }
 
 .cursos-texto p {
@@ -269,6 +272,9 @@ header>div.container-flex{
     line-height: 1.5;
     color: #3a2a1e;
     margin-bottom: 30px;
+    font-family: Segoe;
+    src: url(./fonts/SegoeUIVF.ttf);
+    font-weight: 100;
 }
 
 .btn-cursos {
@@ -280,6 +286,9 @@ header>div.container-flex{
     font-size: 20px;
     text-decoration: none;
     transition: background .3s ease;
+    font-family: Segoe;
+    src: url(./fonts/SegoeUIVF.ttf);
+    font-weight: 100;
 }
 
 .btn-cursos:hover {
@@ -288,31 +297,36 @@ header>div.container-flex{
 
 /* icones  */
 
-#icones{
+#icones {
     display: flex;
     justify-content: center;
     align-items: center;
     margin-bottom: 20px;
     gap: 200px;
-   
+
 }
 
-.icone_texto{
+.icone_texto {
+    display: flex;
+    flex-direction: column;
     align-items: center;
+    justify-content: center;
 }
 
-.icone_texto p{
+.icone_texto p {
     font-family: Segoe;
     src: url(./fonts/SegoeUIVF.ttf);
     font-weight: 100;
-   
+
 }
 
-/* faiza */
+/* faixa */
 .faixa {
     width: 100%;
-    height: 160px; /* ajuste conforme necessário */
-    background: #6c4b3b; /* marrom da imagem */
+    height: 160px;
+    /* ajuste conforme necessário */
+    background: #6c4b3b;
+    /* marrom da imagem */
 }
 
 
@@ -322,8 +336,8 @@ header>div.container-flex{
     width: 100%;
     padding: 40px 0;
     text-align: center;
-     font-family: Noto Sans;
-     src: url(./fonts/noto-sans-condensed-black.ttf);
+    font-family: Noto Sans;
+    src: url(./fonts/noto-sans-condensed-black.ttf);
     font-weight: bolder;
 }
 
@@ -348,11 +362,13 @@ header>div.container-flex{
     display: flex;
     flex-direction: column;
     text-align: left;
+    
 }
 
 .form-contato label {
     font-weight: 600;
     margin-bottom: 5px;
+    
 }
 
 .form-contato input,
@@ -362,11 +378,18 @@ header>div.container-flex{
     border: 1px solid #ccc;
     margin-bottom: 15px;
     font-size: 15px;
+    font-family: Segoe;
+    src: url(./fonts/SegoeUIVF.ttf);
+    font-weight: 100;
 }
 
 .form-contato textarea {
     height: 120px;
     resize: none;
+    font-family: Segoe;
+    src: url(./fonts/SegoeUIVF.ttf);
+    font-weight: 100;
+    
 }
 
 /* Botão */
@@ -378,11 +401,17 @@ header>div.container-flex{
     border-radius: 8px;
     cursor: pointer;
     font-weight: bold;
-    transition: 0.3s ease; /* animação suave */
+    transition: 0.3s ease;
+    font-family: Segoe;
+    src: url(./fonts/SegoeUIVF.ttf);
+    font-weight: 100;
 }
 
 .form-contato button:hover {
-    background-color: #c9b999; /* cor quando passa o mouse */
+    background-color: #c9b999;
+    /* cor quando passa o mouse */
+    
+    
 }
 
 /* Mapa e endereço */
@@ -394,7 +423,7 @@ header>div.container-flex{
 .mapa-info iframe {
     width: 100%;
     height: 260px;
-    border-radius: 20px;      
+    border-radius: 20px;
     overflow: hidden;
 }
 
@@ -409,14 +438,20 @@ header>div.container-flex{
     width: 100%;
     padding: 40px 0;
     text-align: center;
-    
+    font-family: Segoe;
+    src: url(./fonts/SegoeUIVF.ttf);
+    font-weight: 100;
 }
 
 .horario h2 {
     font-size: 32px;
     margin-bottom: 30px;
-    color: #b19764; /* mesma cor dourada da imagem */
+    color: #c9b999;
+    /* mesma cor dourada da imagem */
     font-weight: 700;
+ font-family: Noto Sans;
+    src: url(./fonts/noto-sans-condensed-black.ttf);
+    font-weight: bolder;
 }
 
 /* Container lado a lado */
@@ -456,7 +491,7 @@ header>div.container-flex{
 /* rodape */
 
 .footer {
-    background-color: #6c4b3b; /* marrom do seu site */
+    background-color: #6c4b3b;
     color: white;
     padding: 30px 0 15px 0;
     text-align: center;
@@ -472,12 +507,14 @@ header>div.container-flex{
     justify-content: space-between;
     align-items: center;
     padding-bottom: 25px;
-    border-bottom: 1px solid #ffffff80; /* linha branca fina */
+    border-bottom: 1px solid #ffffff80;
+    /* linha branca fina */
 }
 
 .footer-logo img {
     width: 150px;
-    filter: brightness(1000%); /* deixa o logo branco como na sua foto */
+    filter: brightness(1000%);
+    /* deixa o logo branco como na sua foto */
 }
 
 .footer-social {
@@ -496,14 +533,45 @@ header>div.container-flex{
     transition: 0.3s;
 }
 
-/* Efeito ao passar o mouse */
-.footer-social .icons i:hover {
-    transform: scale(1.2);
-    opacity: 0.8;
-}
-
 .footer-copy {
     margin-top: 20px;
     font-size: 14px;
     color: #ddd;
+}
+
+
+/* -------------------- Responsividade --------------- */
+
+@media screen and (max-width: 768px) {
+#sombra {
+        background-color: #9D562390;
+        backdrop-filter: blur(10px);
+        z-index: 1;
+        position: fixed;
+        width: 100vw;
+        height: 100vh;
+        right: -101vw;
+        transition: .5s;
+    }
+
+    #menu_botao {
+        display: block;
+        z-index: 1;
+    }
+
+nav.menu {
+        /* height: 100vh; */
+        width: 200px;
+        padding: 0px 30px;
+
+        flex-direction: column;
+        justify-content: space-around;
+        gap: 15px;
+
+        position: fixed;
+        top: 165px;
+        right: -210px;
+        z-index: 1;
+        transition: .5s;
+    }
 }
